@@ -10,6 +10,7 @@ Skill Swap is a web platform where users can exchange skills and learn from each
 ## Technologies Used
 - PHP
 - MySQL
+- HTML
 - Bootstrap
 
 ## Author
